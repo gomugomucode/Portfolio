@@ -37,6 +37,8 @@ export const getPersonSchema = () => ({
     siteConfig.social.medium,
     siteConfig.social.twitter,
     siteConfig.social.youtube,
+    siteConfig.social.facebook,
+    siteConfig.social.instagram,
     siteConfig.social.googleMaps,
   ],
   knowsAbout: [
