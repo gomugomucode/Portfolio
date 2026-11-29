@@ -93,7 +93,7 @@ const OpenSourceHub = () => {
   return (
     <SectionShell bordered={false}>
       <SEO
-        title="Open Source Software & Developer Hub — Anupam Baral (@gomugomucode)"
+        title="Open Source & Developer Hub — Anupam Baral"
         description="Explore open-source software repositories, developer tools, Solana Rust programs, and GitHub contributions by Anupam Baral (@gomugomucode)."
         canonicalUrl={url}
         schema={schemas}

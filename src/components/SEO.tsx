@@ -32,15 +32,6 @@ export default function SEO({
   publishDate,
   noIndex = false,
 }: SEOProps) {
-  const fullTitle = title
-    ? title.includes(siteConfig.name)
-      ? title
-      : `${title} — ${siteConfig.name} (${siteConfig.handle})`
-    : `${siteConfig.name} (${siteConfig.handle}) — Full-Stack Developer & AI Engineer`;
-
-  const finalOgTitle = ogTitle || fullTitle;
-  const finalOgDescription = ogDescription || description;
-
   // Normalize canonical: Root always has trailing slash, subroutes have no trailing slash
   let currentUrl = canonicalUrl || `${siteConfig.url}/`;
   if (currentUrl === siteConfig.url) {
@@ -48,6 +39,29 @@ export default function SEO({
   } else if (currentUrl.length > `${siteConfig.url}/`.length && currentUrl.endsWith("/")) {
     currentUrl = currentUrl.replace(/\/+$/, "");
   }
+
+  const keepsHandle =
+    !noIndex &&
+    (currentUrl === `${siteConfig.url}/` || currentUrl === `${siteConfig.url}/about`);
+
+  const cleanedTitle = title
+    ? keepsHandle
+      ? title
+      : title.replace(/\s*\(@gomugomucode\)/g, "")
+    : undefined;
+
+  const fullTitle = cleanedTitle
+    ? cleanedTitle.includes(siteConfig.name)
+      ? cleanedTitle
+      : `${cleanedTitle} — ${siteConfig.name}`
+    : `${siteConfig.name} (${siteConfig.username}) — Developer & AI Engineer, Nepal`;
+
+  const finalOgTitle = ogTitle
+    ? keepsHandle
+      ? ogTitle
+      : ogTitle.replace(/\s*\(@gomugomucode\)/g, "")
+    : fullTitle;
+  const finalOgDescription = ogDescription || description;
 
   return (
     <Helmet>

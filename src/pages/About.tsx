@@ -67,7 +67,7 @@ const About = () => {
   return (
     <div className="space-y-16 md:space-y-24 pt-28 pb-20">
       <SEO
-        title="About Anupam Baral (@gomugomucode)"
+        title="About Anupam Baral (gomugomucode) — Developer, Nepal"
         description="Learn about Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer from Nepal. Explore skills, projects, education, and verified profiles."
         canonicalUrl={url}
         schema={schemas}

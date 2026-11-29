@@ -164,9 +164,7 @@ const Navbar = () => {
           >
             <div className="flex items-center gap-2.5">
               <img src="/logo.webp" alt="Anupam Baral Logo" className="h-9 w-auto object-contain" width="36" height="36" />
-              <span className="hidden sm:inline font-display font-black tracking-tight text-sm">
-                ANUPAM BARAL
-              </span>
+              
             </div>
           </Link>
 

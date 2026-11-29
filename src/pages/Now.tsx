@@ -80,7 +80,7 @@ const Now = () => {
   return (
     <SectionShell bordered={false}>
       <SEO
-        title="What I'm Doing Now (/now) — Anupam Baral (@gomugomucode)"
+        title="What I'm Doing Now — Anupam Baral"
         description="What Anupam Baral (@gomugomucode) is currently building, learning, reading, and working on right now."
         canonicalUrl={url}
         schema={schemas}

@@ -23,7 +23,7 @@ const Home = () => {
   return (
     <div className="flex flex-col w-full">
       <SEO
-        title="Anupam Baral (@gomugomucode) — Full-Stack Developer & AI Engineer"
+        title="Anupam Baral (gomugomucode) — Developer & AI Engineer, Nepal"
         description="Portfolio of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer from Nepal building web applications, AI systems, and software."
         canonicalUrl={`${siteConfig.url}/`}
         schema={schemas}

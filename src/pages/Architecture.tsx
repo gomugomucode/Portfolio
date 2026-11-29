@@ -16,7 +16,7 @@ const Architecture = () => {
   return (
     <SectionShell bordered={false}>
       <SEO
-        title="Systems Architecture & Interactive Design — Anupam Baral (@gomugomucode)"
+        title="Systems Architecture — Anupam Baral"
         description="Interactive systems design, database schemas, API gateway flows, and architecture diagrams built by Anupam Baral (@gomugomucode)."
         canonicalUrl={url}
       />

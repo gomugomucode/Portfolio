@@ -13,7 +13,7 @@ const NotFound = () => {
   return (
     <div className="flex min-h-[70vh] items-center justify-center py-16">
       <SEO
-        title="Page Not Found (404) — Anupam Baral (@gomugomucode)"
+        title="Page Not Found (404) — Anupam Baral"
         description="The requested page could not be found on anupambaral.com.np."
         noIndex={true}
       />
