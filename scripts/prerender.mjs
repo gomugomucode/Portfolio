@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { routes as sharedRoutes } from "./routes.mjs";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -1018,6 +1019,19 @@ const routeMetadata = [
 ];
 
 const prerender = () => {
+  const sharedSet = new Set(sharedRoutes.map((r) => r.url));
+  const prerenderSet = new Set(routeMetadata.map((m) => m.route));
+  for (const r of sharedRoutes) {
+    if (!prerenderSet.has(r.url)) {
+      console.warn(`[Prerender] Warning: route "${r.url}" is in routes.mjs but missing from prerender.mjs routeMetadata.`);
+    }
+  }
+  for (const m of routeMetadata) {
+    if (!sharedSet.has(m.route)) {
+      console.warn(`[Prerender] Warning: route "${m.route}" is in prerender.mjs routeMetadata but missing from routes.mjs.`);
+    }
+  }
+
   const indexHtmlPath = path.join(distDir, "index.html");
   if (!fs.existsSync(indexHtmlPath)) {
     console.error(
