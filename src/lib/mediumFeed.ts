@@ -33,7 +33,7 @@ export const FALLBACK_ARTICLES: MediumArticle[] = [
     author: "Anupam Baral",
     featuredImage: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=800",
     categories: ["Web3", "Solana", "Rust", "Architecture"],
-    excerpt: "A comprehensive deep dive into engineering atomic ride contracts, driver reputation mechanisms, and real-time signalling systems using Rust, Web3.js, and Firebase.",
+    excerpt: "Deep dive into engineering atomic ride contracts, driver reputation mechanisms, and real-time signaling using Rust, Web3.js, and Firebase.",
     readingTime: "8 min read",
     wordCount: 1650,
     content: `
@@ -79,7 +79,7 @@ export const FALLBACK_ARTICLES: MediumArticle[] = [
     author: "Anupam Baral",
     featuredImage: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=800",
     categories: ["React", "Node.js", "Express", "System Design"],
-    excerpt: "Analyzing MySQL persistence designs, decoupling frontend applications, and designing zero-latency CDN distributions for heavy educational platform architectures.",
+    excerpt: "Analyzing MySQL persistence designs, decoupled frontends, and zero-latency CDN distributions for high-concurrency educational platforms.",
     readingTime: "6 min read",
     wordCount: 1200,
     content: `
@@ -111,7 +111,7 @@ ORDER BY c.featured DESC;</code></pre>
     author: "Anupam Baral",
     featuredImage: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800",
     categories: ["Python", "AI / ML", "TypeScript", "Pipelines"],
-    excerpt: "How to bridge Python machine learning backends with TypeScript API gateways. Implement structural runtime validations to protect latency-critical production applications.",
+    excerpt: "How to bridge Python ML backends with TypeScript API gateways using structural runtime validations for latency-critical production apps.",
     readingTime: "5 min read",
     wordCount: 980,
     content: `

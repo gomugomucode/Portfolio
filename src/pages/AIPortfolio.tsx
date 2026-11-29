@@ -85,7 +85,7 @@ const AIPortfolio = () => {
     <SectionShell bordered={false}>
       <SEO
         title="AI & Machine Learning Engineering Portfolio — Anupam Baral (@gomugomucode)"
-        description="Dedicated AI portfolio of Anupam Baral (@gomugomucode): Python ML inference pipelines, Pydantic schema gateways, LLM integrations, and machine learning architectures."
+        description="AI portfolio of Anupam Baral (@gomugomucode): Python ML inference pipelines, Pydantic schema gateways, LLM integrations, and machine learning systems."
         canonicalUrl={url}
         schema={schemas}
       />

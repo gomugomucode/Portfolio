@@ -5,7 +5,7 @@ export const siteConfig = {
   url: "https://anupambaral.com.np",
   ogImage: "https://anupambaral.com.np/og-image.webp",
   description:
-    "Official portfolio of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer from Nepal building web applications, AI systems, and software projects.",
+    "Portfolio of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer from Nepal building web applications, AI systems, and software.",
   primaryKeywords: [
     "Anupam Baral",
     "gomugomucode",

@@ -46,11 +46,11 @@ const routeMetadata = [
     route: "/",
     title: "Anupam Baral (@gomugomucode) — Full-Stack Developer & AI Engineer",
     description:
-      "Official portfolio of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer from Nepal building web applications, AI systems, and software projects.",
+      "Portfolio of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer from Nepal building web applications, AI systems, and software.",
     ogTitle:
       "Anupam Baral (@gomugomucode) — Full-Stack Developer & AI Engineer",
     ogDescription:
-      "Official portfolio of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer from Nepal building web applications, AI systems, and software projects.",
+      "Portfolio of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer from Nepal building web applications, AI systems, and software.",
     ogImage: DEFAULT_IMAGE,
     bodyHtml: `
       ${sharedNavHtml}
@@ -160,7 +160,7 @@ const routeMetadata = [
     route: "/about",
     title: "About Anupam Baral (@gomugomucode)",
     description:
-      "Authoritative profile and biographical overview of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer based in Nepal specializing in React, Next.js, Python, Supabase, and Solana.",
+      "Profile of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer in Nepal specializing in React, Next.js, Python, Supabase, and Solana.",
     ogImage: DEFAULT_IMAGE,
     bodyHtml: `
       ${sharedNavHtml}
@@ -347,7 +347,7 @@ const routeMetadata = [
     route: "/projects/web3-loyalty-protocol",
     title: "Web3 Loyalty Protocol — Anupam Baral (@gomugomucode)",
     description:
-      "Technical case study of a Solana Web3 loyalty rewards protocol featuring automated smart contract distributions, sub-cent transaction costs, and instant token settlement.",
+      "Technical case study of a Solana Web3 loyalty rewards protocol with automated smart contract distributions, sub-cent fees, and instant settlement.",
     ogImage: `${SITE_URL}/solana.webp`,
     bodyHtml: `
       ${sharedNavHtml}
@@ -424,7 +424,7 @@ const routeMetadata = [
     route: "/projects/yarshabyte-it-company",
     title: "YarshaByte: IT Company — Anupam Baral (@gomugomucode)",
     description:
-      "In-depth case study of YarshaByte: an innovative IT company delivering software engineering, web development, and digital services built with Next.js, Tailwind CSS, and fluid motion design.",
+      "Case study of YarshaByte, an IT company delivering software engineering and web development with Next.js, Tailwind CSS, and fluid motion design.",
     ogImage: `${SITE_URL}/yarshabyte.webp`,
     bodyHtml: `
       ${sharedNavHtml}
@@ -506,7 +506,7 @@ const routeMetadata = [
     title:
       "Architecting Yatra: Decentralized Ride-Sharing Protocol on Solana — Anupam Baral (@gomugomucode)",
     description:
-      "A comprehensive deep dive into engineering atomic ride contracts, driver reputation mechanisms, and real-time signalling systems using Rust, Web3.js, and Firebase.",
+      "Deep dive into engineering atomic ride contracts, driver reputation mechanisms, and real-time signaling using Rust, Web3.js, and Firebase.",
     ogImage: `${SITE_URL}/yatra.webp`,
     bodyHtml: `
       ${sharedNavHtml}
@@ -542,7 +542,7 @@ const routeMetadata = [
     title:
       "Decoupling Large-Scale LMS Content Deliveries — Anupam Baral (@gomugomucode)",
     description:
-      "Analyzing MySQL persistence designs, decoupling frontend applications, and designing zero-latency CDN distributions for heavy educational platform architectures.",
+      "Analyzing MySQL persistence designs, decoupled frontends, and zero-latency CDN distributions for high-concurrency educational platforms.",
     ogImage: `${SITE_URL}/elearning-preview.webp`,
     bodyHtml: `
       ${sharedNavHtml}
@@ -575,7 +575,7 @@ const routeMetadata = [
     title:
       "Type-Safe AI Inference: Python Models to TS Gateways — Anupam Baral (@gomugomucode)",
     description:
-      "How to bridge Python machine learning backends with TypeScript API gateways. Implement structural runtime validations to protect latency-critical production applications.",
+      "How to bridge Python ML backends with TypeScript API gateways using structural runtime validations for latency-critical production apps.",
     ogImage: DEFAULT_IMAGE,
     bodyHtml: `
       ${sharedNavHtml}
