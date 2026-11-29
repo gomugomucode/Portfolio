@@ -44,11 +44,11 @@ const sharedFooterHtml = `
 const routeMetadata = [
   {
     route: "/",
-    title: "Anupam Baral (@gomugomucode) — Full-Stack Developer & AI Engineer",
+    title: "Anupam Baral (gomugomucode) — Developer & AI Engineer, Nepal",
     description:
       "Portfolio of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer from Nepal building web applications, AI systems, and software.",
     ogTitle:
-      "Anupam Baral (@gomugomucode) — Full-Stack Developer & AI Engineer",
+      "Anupam Baral (gomugomucode) — Developer & AI Engineer, Nepal",
     ogDescription:
       "Portfolio of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer from Nepal building web applications, AI systems, and software.",
     ogImage: DEFAULT_IMAGE,
@@ -158,7 +158,7 @@ const routeMetadata = [
   },
   {
     route: "/about",
-    title: "About Anupam Baral (@gomugomucode)",
+    title: "About Anupam Baral (gomugomucode) — Developer, Nepal",
     description:
       "Profile of Anupam Baral (@gomugomucode), a Full-Stack Developer and AI Engineer in Nepal specializing in React, Next.js, Python, Supabase, and Solana.",
     ogImage: DEFAULT_IMAGE,
@@ -209,7 +209,7 @@ const routeMetadata = [
   },
   {
     route: "/projects",
-    title: "Software Engineering Portfolio & Projects — Anupam Baral (@gomugomucode)",
+    title: "Software Engineering Projects — Anupam Baral",
     description:
       "Explore production projects built by Anupam Baral, featuring scalable web applications, AI/ML integrations, and open-source contributions.",
     ogImage: DEFAULT_IMAGE,
@@ -256,7 +256,7 @@ const routeMetadata = [
   },
   {
     route: "/projects/e-learning-platform",
-    title: "E-Learning LMS Platform — Anupam Baral (@gomugomucode)",
+    title: "E-Learning LMS Platform — Anupam Baral",
     description:
       "In-depth technical case study of a decoupled React LMS platform with MySQL query optimizations, sub-1.2s load speeds, and Vercel edge caching.",
     ogImage: `${SITE_URL}/elearning-preview.webp`,
@@ -301,7 +301,7 @@ const routeMetadata = [
   },
   {
     route: "/projects/yatra-solana-ride-sharing",
-    title: "Yatra: Solana Ride-Sharing Protocol — Anupam Baral (@gomugomucode)",
+    title: "Yatra — Solana Ride-Sharing — Anupam Baral",
     description:
       "Architectural breakdown of Yatra: a Solana decentralized ride-sharing engine written in Rust smart contracts with Firebase RTDB signaling and Web3.js.",
     ogImage: `${SITE_URL}/yatra.webp`,
@@ -345,7 +345,7 @@ const routeMetadata = [
   },
   {
     route: "/projects/web3-loyalty-protocol",
-    title: "Web3 Loyalty Protocol — Anupam Baral (@gomugomucode)",
+    title: "Web3 Loyalty Protocol — Anupam Baral",
     description:
       "Technical case study of a Solana Web3 loyalty rewards protocol with automated smart contract distributions, sub-cent fees, and instant settlement.",
     ogImage: `${SITE_URL}/solana.webp`,
@@ -386,7 +386,7 @@ const routeMetadata = [
   },
   {
     route: "/projects/greenstar-suppliers",
-    title: "Greenstar Suppliers — Anupam Baral (@gomugomucode)",
+    title: "Greenstar Suppliers — Anupam Baral",
     description:
       "Production case study of Greenstar Suppliers: a Next.js 16 product catalogue and order enquiry web app for entrance & home automation in Nepal.",
     ogImage: `${SITE_URL}/greenstarphoto.png`,
@@ -422,7 +422,7 @@ const routeMetadata = [
   },
   {
     route: "/projects/yarshabyte-it-company",
-    title: "YarshaByte: IT Company — Anupam Baral (@gomugomucode)",
+    title: "YarshaByte — IT Company & Digital Solutions — Anupam Baral",
     description:
       "Case study of YarshaByte, an IT company delivering software engineering and web development with Next.js, Tailwind CSS, and fluid motion design.",
     ogImage: `${SITE_URL}/yarshabyte.webp`,
@@ -462,7 +462,7 @@ const routeMetadata = [
   },
   {
     route: "/blog",
-    title: "Engineering Blog & Technical Articles — Anupam Baral (@gomugomucode)",
+    title: "Engineering Blog & Technical Articles — Anupam Baral",
     description:
       "Articles on software architecture, Solana Web3 smart contracts, React/Next.js performance, and Python machine learning pipelines.",
     ogImage: DEFAULT_IMAGE,
@@ -503,8 +503,7 @@ const routeMetadata = [
   },
   {
     route: "/blog/yatra-solana-ride-sharing-protocol",
-    title:
-      "Architecting Yatra: Decentralized Ride-Sharing Protocol on Solana — Anupam Baral (@gomugomucode)",
+    title: "Yatra Solana Protocol — Anupam Baral",
     description:
       "Deep dive into engineering atomic ride contracts, driver reputation mechanisms, and real-time signaling using Rust, Web3.js, and Firebase.",
     ogImage: `${SITE_URL}/yatra.webp`,
@@ -539,8 +538,7 @@ const routeMetadata = [
   },
   {
     route: "/blog/decoupled-lms-architectures",
-    title:
-      "Decoupling Large-Scale LMS Content Deliveries — Anupam Baral (@gomugomucode)",
+    title: "Decoupled LMS Architectures — Anupam Baral",
     description:
       "Analyzing MySQL persistence designs, decoupled frontends, and zero-latency CDN distributions for high-concurrency educational platforms.",
     ogImage: `${SITE_URL}/elearning-preview.webp`,
@@ -572,8 +570,7 @@ const routeMetadata = [
   },
   {
     route: "/blog/type-safe-ai-pipelines",
-    title:
-      "Type-Safe AI Inference: Python Models to TS Gateways — Anupam Baral (@gomugomucode)",
+    title: "Type-Safe AI Pipelines — Anupam Baral",
     description:
       "How to bridge Python ML backends with TypeScript API gateways using structural runtime validations for latency-critical production apps.",
     ogImage: DEFAULT_IMAGE,
@@ -604,8 +601,7 @@ const routeMetadata = [
   },
   {
     route: "/blog/nextjs-edge-rendering",
-    title:
-      "Optimizing Next.js Edge Rendering for E-commerce — Anupam Baral (@gomugomucode)",
+    title: "Next.js Edge Rendering — Anupam Baral",
     description:
       "Strategies for achieving sub-second LCP on content-heavy e-commerce pages using Next.js Edge runtime, streaming SSR, and aggressive caching.",
     ogImage: DEFAULT_IMAGE,
@@ -639,7 +635,7 @@ const routeMetadata = [
   },
   {
     route: "/now",
-    title: "What I'm Doing Now (/now) — Anupam Baral (@gomugomucode)",
+    title: "What I'm Doing Now — Anupam Baral",
     description:
       "A real-time snapshot of current engineering projects, active learning roadmap, reading list, and availability of Anupam Baral.",
     ogImage: DEFAULT_IMAGE,
@@ -666,7 +662,7 @@ const routeMetadata = [
   },
   {
     route: "/for-recruiters",
-    title: "Fast-Track Hiring Guide for Recruiters — Anupam Baral (@gomugomucode)",
+    title: "For Recruiters & Hiring — Anupam Baral",
     description:
       "Comprehensive technical candidate breakdown for recruiters & hiring managers. Stack highlights, availability, timezones, and direct resume access.",
     ogImage: DEFAULT_IMAGE,
@@ -694,7 +690,7 @@ const routeMetadata = [
   },
   {
     route: "/ai",
-    title: "AI & Machine Learning Engineering Portfolio — Anupam Baral (@gomugomucode)",
+    title: "AI & ML Engineering Portfolio — Anupam Baral",
     description:
       "Python machine learning inference microservices, FastAPI type-safe gateways, LLM structured schema prompts, and AI systems by Anupam Baral.",
     ogImage: DEFAULT_IMAGE,
@@ -748,7 +744,7 @@ const routeMetadata = [
   },
   {
     route: "/open-source",
-    title: "Open Source Software & Developer Tools — Anupam Baral (@gomugomucode)",
+    title: "Open Source & Developer Hub — Anupam Baral",
     description:
       "Open-source developer utility libraries, Solana Web3 packages, React components, and GitHub repositories by Anupam Baral.",
     ogImage: DEFAULT_IMAGE,
@@ -792,7 +788,7 @@ const routeMetadata = [
   },
   {
     route: "/contact",
-    title: "Contact & Hire Full-Stack & AI Engineer — Anupam Baral (@gomugomucode)",
+    title: "Contact & Hire — Anupam Baral",
     description:
       "Get in touch with Anupam Baral for freelance development work, open-source collaborations, AI software pipelines, or full-time engineering roles.",
     ogImage: DEFAULT_IMAGE,
@@ -824,7 +820,7 @@ const routeMetadata = [
   },
   {
     route: "/uses",
-    title: "Developer Setup, Tooling & Tech Stack (/uses) — Anupam Baral (@gomugomucode)",
+    title: "Developer Setup & Tech Stack — Anupam Baral",
     description:
       "A detailed list of the hardware, code editor setup, terminal configuration, and AI tools used daily by Anupam Baral.",
     ogImage: DEFAULT_IMAGE,
@@ -868,7 +864,7 @@ const routeMetadata = [
   },
   {
     route: "/architecture",
-    title: "Systems Architecture & Interactive Design — Anupam Baral (@gomugomucode)",
+    title: "Systems Architecture — Anupam Baral",
     description:
       "Interactive systems design, database schemas, API gateway flows, and architecture diagrams built by Anupam Baral.",
     ogImage: DEFAULT_IMAGE,
@@ -907,7 +903,7 @@ const routeMetadata = [
   },
   {
     route: "/playground",
-    title: "Interactive Security & Algorithmic Playground — Anupam Baral (@gomugomucode)",
+    title: "Interactive Code Playground — Anupam Baral",
     description:
       "Interactive code playground showcasing security sanitization, rate limiting algorithms, and multi-domain fuzzy search engines.",
     ogImage: DEFAULT_IMAGE,
@@ -941,7 +937,7 @@ const routeMetadata = [
   },
   {
     route: "/privacy",
-    title: "Privacy Policy — Anupam Baral (@gomugomucode)",
+    title: "Privacy Policy — Anupam Baral",
     description:
       "Privacy policy and data protection standards for Anupam Baral's developer portfolio website.",
     ogImage: DEFAULT_IMAGE,
@@ -983,7 +979,7 @@ const routeMetadata = [
   },
   {
     route: "/terms",
-    title: "Terms of Service — Anupam Baral (@gomugomucode)",
+    title: "Terms of Service — Anupam Baral",
     description:
       "Standard terms of service and usage conditions for Anupam Baral's developer portfolio website.",
     ogImage: DEFAULT_IMAGE,
@@ -1161,11 +1157,11 @@ const prerender = () => {
   let notFoundHtml = baseHtml;
   notFoundHtml = notFoundHtml.replace(
     /<title>.*?<\/title>/gis,
-    `<title>Page Not Found (404) | Anupam Baral</title>`,
+    `<title>Page Not Found (404) — Anupam Baral</title>`,
   );
   notFoundHtml = notFoundHtml.replace(
     /<meta\s+name="title"\s+content=".*?"\s*\/?>/gis,
-    `<meta name="title" content="Page Not Found (404) | Anupam Baral" />`,
+    `<meta name="title" content="Page Not Found (404) — Anupam Baral" />`,
   );
   notFoundHtml = notFoundHtml.replace(
     /<meta\s+name="description"\s+content=".*?"\s*\/?>/gis,
