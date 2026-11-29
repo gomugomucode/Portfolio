@@ -1199,6 +1199,14 @@ const prerender = () => {
     `<meta name="title" content="Page Not Found (404) — Anupam Baral" />`,
   );
   notFoundHtml = notFoundHtml.replace(
+    /<meta\s+property="og:title"\s+content=".*?"\s*\/?>/gis,
+    `<meta property="og:title" content="Page Not Found (404) — Anupam Baral" />`,
+  );
+  notFoundHtml = notFoundHtml.replace(
+    /<meta\s+name="twitter:title"\s+content=".*?"\s*\/?>/gis,
+    `<meta name="twitter:title" content="Page Not Found (404) — Anupam Baral" />`,
+  );
+  notFoundHtml = notFoundHtml.replace(
     /<meta\s+name="description"\s+content=".*?"\s*\/?>/gis,
     `<meta name="description" content="The requested page could not be found on anupambaral.com.np." />`,
   );
