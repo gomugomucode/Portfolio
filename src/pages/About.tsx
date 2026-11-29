@@ -83,11 +83,11 @@ const About = () => {
             </div>
 
             <h1 className="heading-display-lg tracking-tight">
-              About Anupam Baral
+              Anupam Baral
             </h1>
 
             <p className="text-xl md:text-2xl text-muted-foreground leading-relaxed font-light">
-              Full-Stack Developer & AI Engineer building reliable, accessible web applications, scalable Python machine learning pipelines, and decentralized Web3 systems from Nepal.
+              Anupam Baral, also known as gomugomucode, is a Full-Stack Developer and AI Engineer from Butwal, Nepal, building reliable web applications, Python machine learning pipelines, and decentralized Web3 systems.
             </p>
 
             {/* Quick Facts Strip */}

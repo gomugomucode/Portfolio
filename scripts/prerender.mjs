@@ -59,7 +59,7 @@ const routeMetadata = [
         <section>
           <p>Full-Stack Developer & AI Engineer · Butwal, Nepal</p>
           <h1>Anupam Baral</h1>
-          <p>Anupam Baral is a Full-Stack Developer and AI Engineer from Nepal, known online as <strong>gomugomucode</strong> (@gomugomucode). I build production web applications with React, Next.js, and TypeScript, engineer intelligent Python microservices, and architect decentralized systems on Solana.</p>
+          <p>Anupam Baral, also known as <strong>gomugomucode</strong> (@gomugomucode), is a Full-Stack Developer and AI Engineer from Butwal, Nepal. I build production web applications with React, Next.js, and TypeScript, engineer intelligent Python microservices, and architect decentralized systems on Solana.</p>
           <p>Location: Butwal, Nepal (GMT+5:45). Available for Full-time Roles & Freelance Contracts.</p>
           <p><a href="/contact">Hire Me for Projects</a> | <a href="/Anupambaral-cv.docx">Download CV</a></p>
         </section>
@@ -189,8 +189,8 @@ const routeMetadata = [
       <main>
         <section>
           <p>01 — Identity & Background (@gomugomucode)</p>
-          <h1>About Anupam Baral</h1>
-          <p>Full-Stack Developer & AI Engineer building reliable, accessible web applications, scalable Python machine learning pipelines, and decentralized Web3 systems from Nepal.</p>
+          <h1>Anupam Baral</h1>
+          <p>Anupam Baral, also known as gomugomucode, is a Full-Stack Developer and AI Engineer from Butwal, Nepal, building reliable web applications, Python machine learning pipelines, and decentralized Web3 systems.</p>
           <p>Location: Butwal, Nepal (GMT+5:45) | Education: BCA, Tribhuvan University | Specialization: React, Next.js, Python & AI</p>
         </section>
         <section>

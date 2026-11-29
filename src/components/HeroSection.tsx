@@ -101,7 +101,7 @@ const HeroSection = () => {
                 variants={itemVariants}
                 className="hero-intro hidden md:block text-base sm:text-lg lg:text-[1.2rem] font-medium leading-relaxed text-foreground/80 max-w-2xl"
               >
-                Full-Stack Developer and AI Engineer architecting high-performance web applications with <strong>React</strong> and <strong>TypeScript</strong>, intelligent <strong>Python ML</strong> microservices, and decentralized systems on <strong>Solana</strong>.
+                <strong>Anupam Baral</strong>, also known as <strong>gomugomucode</strong>, is a Full-Stack Developer and AI Engineer from Butwal, Nepal, architecting web applications with <strong>React</strong> and <strong>TypeScript</strong>, <strong>Python ML</strong> microservices, and decentralized systems on <strong>Solana</strong>.
               </motion.p>
 
               {/* Meta Row: Location, Quick Copy Email, Quick Chips */}
