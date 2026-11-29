@@ -6,7 +6,7 @@ const Privacy = () => {
   return (
     <div className="w-full max-w-2xl mx-auto px-4 pt-32 pb-16">
       <SEO
-        title="Privacy Policy — Anupam Baral (@gomugomucode)"
+        title="Privacy Policy — Anupam Baral"
         description="Privacy policy and data protection standards for Anupam Baral's developer portfolio."
         canonicalUrl="https://anupambaral.com.np/privacy"
       />

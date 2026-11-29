@@ -12,7 +12,7 @@ const Uses = () => {
   return (
     <SectionShell bordered={false}>
       <SEO
-        title="Developer Setup, Tooling & Tech Stack (/uses) — Anupam Baral (@gomugomucode)"
+        title="Developer Setup & Tech Stack — Anupam Baral"
         description="A curated look into the hardware, software, editor setup, terminal configuration, and AI engineering tools used daily by Anupam Baral (@gomugomucode)."
         canonicalUrl={url}
       />

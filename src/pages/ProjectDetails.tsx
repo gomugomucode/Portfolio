@@ -81,7 +81,7 @@ const ProjectDetails = () => {
   return (
     <SectionShell bordered={false}>
       <SEO
-        title={`${project.title} — Anupam Baral (@gomugomucode)`}
+        title={`${project.title} — Anupam Baral`}
         description={project.seoDescription}
         canonicalUrl={url}
         ogImage={`${siteConfig.url}${project.imageUrl}`}
